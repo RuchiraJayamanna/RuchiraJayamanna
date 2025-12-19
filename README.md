@@ -1,87 +1,106 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=6A8FFF&center=true&vCenter=true&width=600&lines=Welcome+to+Digital+World!;I+am;Fullstack+Developer;AI+Enthusiast;Tech+Explorer" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ruchira%20Jayamanna&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" />
 </div>
-
-<br />
-
-<p align="center">
-  <em>
-    Fullstack developer with a passion for crafting efficient, scalable solutions. <br />
-    Driven by a dream to harness the power of AI and push the boundaries of technology.
-  </em>
-</p>
-
-<br />
 
 <div align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=framer&logoColor=white" alt="Frappe" />
-  <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" alt="ERPNext" />
-  <img src="https://img.shields.io/badge/AI-00B2FF?style=for-the-badge&logo=adobe&logoColor=white" alt="AI" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RuchiraJayamanna&show_icons=true&count_private=true&hide_border=true&title_color=6A8FFF&icon_color=6A8FFF&text_color=C9D1D9&bg_color=0D1117" width="450" alt="Ruchira's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=RuchiraJayamanna&theme=tokyonight_duo&hide_border=true&background=0D1117&stroke=6A8FFF&ring=6A8FFF&fire=6A8FFF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=C9D1D9" width="450" alt="Ruchira's GitHub Streak" />
-</div>
-
-<br />
-
-<h2 align="center">🛠️ My Tech Stack</h2>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,python,js,react,nodejs,html,css,mysql,git,docker,vscode&perline=7" alt="My Tech Stack" />
-</div>
-
-<br />
-
-<details>
-  <summary><h3>📊 GitHub Insights</h3></summary>
-  <br />
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RuchiraJayamanna&layout=compact&hide_border=true&title_color=6A8FFF&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages" />
+  
+  ### | Fullstack Developer | 
+  
+  <p>
+    <em>Crafting elegant solutions at the intersection of code and creativity</em>
   </p>
-</details>
+  
+</div>
 
 <br />
 
-<h2 align="center">🌐 Connect with Me</h2>
+## 👨‍💻 About Me
+
+```typescript
+const ruchira = {
+    location: "Sri Lanka 🇱🇰",
+    role: "Fullstack Developer",
+    currentFocus: "Building scalable web applications",
+    lifePhilosophy: "Learn, Build, Share, Repeat 🔄"
+};
+```
+
+Specialize in transforming complex problems into elegant, user-friendly solutions. With a strong foundation in both frontend and backend technologies, Create seamless digital experiences that make a difference.
+
+<br />
+
+## 🛠️ Tech Arsenal
+
 <div align="center">
-  <a href="mailto:donruchira123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/ruchirajayamanna/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/ruchira.jayamanne/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://www.instagram.com/ruchira_jayamanna/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.threads.net/@ruchira_jayamanna" target="_blank">
-    <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" />
-  </a>
-  <a href="https://x.com/DonRuchira_RJ" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="https://ruchirajayamanna.wuaze.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
+
+### Backend Mastery
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Frappe](https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=framer&logoColor=white)
+![ERPNext](https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white)
+
+### Frontend Excellence
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+
+### Tools & More
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+</div>
+
+<br />
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=RuchiraJayamanna&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RuchiraJayamanna&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
+</div>
+
+<br />
+
+## 📈 Contribution Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RuchiraJayamanna&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FF6B6B" alt="Contribution Graph" />
+</div>
+
+<br />
+
+## 🌐 Let's Connect & Collaborate
+
+<div align="center">
+  
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruchirajayamanna/)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ruchirajayamanna.wuaze.com/)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:donruchira123@gmail.com)
+  [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/DonRuchira_RJ)
+  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ruchira_jayamanna/)
+  
+  <br />
+  
+  ![Profile Views](https://komarev.com/ghpvc/?username=RuchiraJayamanna&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
+  
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=RuchiraJayamanna&color=6A8FFF&style=for-the-badge" alt="Profile Views" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
 </div>
 
-<br />
-
-<p align="center">
-  <em>"Exploring the frontiers of technology, one line of code at a time. Join me on this exciting journey!"</em>
-</p>
+<div align="center">
+  
+  ### ⭐ From [RuchiraJayamanna](https://github.com/RuchiraJayamanna) with 💙
+  
+  <sub>💡 "Code is poetry written in logic" 💡</sub>
+  
+</div>
