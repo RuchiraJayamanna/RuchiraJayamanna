@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Ruchira%20Jayamanna&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Engineer%20%C2%B7%20ERPNext%20%26%20Frappe&descAlignY=56&descSize=18" width="100%" alt="Ruchira Jayamanna" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Ruchira%20Jayamanna&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Engineer%20%C2%B7%20ERPNext%20and%20Frappe&descAlignY=56&descSize=18" width="100%" alt="Ruchira Jayamanna" />
 
 <a href="https://github.com/RuchiraJayamanna">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=Full+Stack+Engineer;ERPNext+%26+Frappe+Specialist;Building+business+systems+that+scale;Always+learning%2C+always+shipping" alt="Typing intro" />
